@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="WreScriptInterpreter_demo/WreScriptInterpreter_demo.vcxproj" Id="254d6066-ec8c-409a-8a24-73997f7c6f01" />
+</Solution>
